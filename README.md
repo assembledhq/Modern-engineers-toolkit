@@ -2,8 +2,11 @@
 
 Resources from **"The Modern Engineer's Toolkit: Tools and Workflows in the AI Era"** – an event featuring engineers from OpenAI, Anthropic, and Assembled demonstrating cutting-edge AI development workflows.
 
+
 📅 **Event:** September 15, 2025 | San Francisco, CA
+
 🔗 **Details:** [View on Luma](https://luma.com/6uc5wjv1)
+
 🏢 **Hosted by:** [Assembled](https://www.assembled.com/)
 
 ## About the Event
